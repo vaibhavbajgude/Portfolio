@@ -1,7 +1,7 @@
 import React from 'react'
 import ProjectCard from './ProjectCard'
 import img from "../assets/home-main.svg"
-import { DATA } from './uteils/data'
+import { DATA } from './uteils/data.js'
 
 
 const Secondpg = () => {
@@ -13,12 +13,13 @@ const Secondpg = () => {
 
 
  
-            <div className='project-card'>
+            <div className='project-container'>
                
                {
                  DATA?.map((project)=>{
-                     <ProjectCard img={project?.img} name={project?.name} info={project?.info} github_link={project?.github_link}
-                      live_link={project?.live_link}/>
+
+
+                    return <ProjectCard project={project}  />
                  })
                }
 

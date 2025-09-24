@@ -21,7 +21,7 @@ const App = () => {
           </div>
 
           <div >
-            <button className='btn'>Resume</button>
+            <a href="https://www.easycode.support/"><button className='btn'>Resume</button></a>
           </div>
         </div>
 
