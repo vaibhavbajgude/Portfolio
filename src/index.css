@@ -1,0 +1,142 @@
+*{
+ 
+  overflow-x: hidden;
+}
+body{
+     background-color: black;
+}
+
+
+
+.first-container{
+  height: 100vh;
+  width: 100vw;
+ position: relative;
+}
+
+.particles-container{
+  height: 100%;
+  width:100%
+}
+
+.hero-container{
+  height: 100vh;
+  width: 100vw;
+  position: absolute;
+  top: 0;
+  /* background-color: red; */
+
+
+}
+
+.Info-container{
+  height: 80vh;
+  width: 50%;
+  /* background-color: blue; */
+  position: absolute;
+  top: 0;
+   display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+}
+
+.child-info{
+  
+
+}
+
+.Image-container{
+  height: 100vh;
+  width: 50%;
+  /* background-color: aqua; */
+  position: absolute;
+    right: 0;
+    
+}
+
+.name-text{
+
+  color: white;
+  font-size: 3em;
+ 
+
+}
+.p-text{
+  color: rgba(220, 199, 199, 0.855);
+  text-align: start;
+
+  
+}
+
+.Edu-text{
+  color: rgba(95, 89, 89, 0.6);
+  
+}
+
+.btn{
+  height: 40px;
+  width: 100px;
+  border-radius: 5px;
+  background-color: rgba(141, 107, 173, 0.797);
+  border: none;
+  cursor: pointer;
+  color:rgba(6, 6, 26, 0.981)
+}
+
+
+ /* second page */
+
+.second-container{
+  height: 100vh;
+  width: 100vw;
+  background-color: black;
+}
+
+h1{
+  color: white;
+}
+
+.second-heading{
+  padding-left: 20px;
+}
+
+.summery-text{
+  color: aliceblue;
+  padding: 10px;
+  text-align: center;
+}
+
+.project-container{
+
+}
+
+.project-card{
+  height: 50vh;
+  width: 20vw;
+  background-color: grey;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 10px;
+  position: relative;
+}
+
+.project-links{
+ position: absolute;
+ right: 10px;
+ top: 3px;
+
+}
+
+.project-links span{
+  margin-left: 4px;
+  font-size:1.2em ;
+  cursor: pointer;
+}
+
+.project-card a{
+  text-decoration: none;
+}
